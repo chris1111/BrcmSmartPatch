@@ -228,7 +228,8 @@ been tested on real hardware so far.
 - **headkaze** - BrcmPatchRAM changes for macOS Catalina and later.
 - Firmware files are the property of Broadcom.
 
-BrcmPatchRAM is licensed under GPL-2.0; the device list and firmwares used here come from it.
+BrcmPatchRAM is licensed under GPL-2.0 or later; the device list and firmwares
+used here come from it. BrcmSmartPatch is licensed under GPL-3.0.
 
 ## Author
 
